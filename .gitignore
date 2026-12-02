@@ -1,0 +1,21 @@
+# R and RStudio session files
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Local configuration and deployment records
+.Renviron
+.env
+.env.*
+rsconnect/
+
+# Local imagery used to test the offline edition
+/offline_basemap_version/local_imagery/
+*.tif
+*.tiff
+/offline_basemap_version.zip
+
+# Operating system files
+Thumbs.db
+.DS_Store
