@@ -16,6 +16,10 @@ Aircraft and camera identifiers were checked against the [DJI Developer Product 
 
 Changing a mission-defining mapping setting after export revokes the handoff and returns the workflow to Stage 1; export again before continuing. Review all generated missions and aircraft safety settings before flight.
 
+## Offline basemap edition
+
+`offline_basemap_version/` runs this same planner with a local GeoTIFF basemap for planning without internet tile services. It loads this folder's `app.R`, so both editions share the planner code. See its [README](offline_basemap_version/README.md). It is excluded from shinyapps.io deployments.
+
 ## Land and restriction zones
 
 Both planners now use the land mask and airspace layers from the Megafauna Drone Survey Planner. The modules `airspace_check.R` and `land_mask.R` and their data are copied, unchanged, into `restrictions/`. The seagrass-specific helpers are in `restrictions/restrictions.R`. The integrated app loads the data once and shares it between the two planners.
